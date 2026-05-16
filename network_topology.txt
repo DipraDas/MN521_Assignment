@@ -1,0 +1,7 @@
+This project implements a star topology network design where all end devices are linked to a central switch which is connected to a router serving as a gateway between the networks.
+The setup consists of these following components:
+* 1 Router
+* 1 Switch
+* 3 PCs
+Star topology is the most used modern networking system due to its high reliability, good scalability, and ease of troubleshooting. Even if a single cable or device fails the network continues its normal functionality and new devices can also be added without affecting the existing connection to the network.
+This configuration strongly resembles the real-world LAN setups in typical offices, schools and small businesses where multiple devices communicate through a centralized switch while the router allows the devices to access and communicate with other networks working as the gateway. Copper straight-through cables were used throughout the network, with the PCs connected via switch ports and the router linked to the switch through its GigabitEthernet0/0 interface.
